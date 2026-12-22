@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+study_tasks.json
+.env
+.streamlit/secrets.toml
+app_backup.py
+app_before_flashcard_fix.py
