@@ -10,3 +10,4 @@ pymupdf
 Pillow
 pytesseract
 xlrd
+beautifulsoup4
